@@ -3,22 +3,12 @@
 
 #include"Dxlib.h"
 
-void Init();
+void Game::Init()
+{
+	SetUseZBuffer3D(TRUE);
 
-void Update();
+	SetWriteZBuffer3D(TRUE);
 
-void Draw();
+	//CubeÇê∂ê¨
 
-void UpdateInput();
-
-void UpdateCamera();
-
-void DrawObject();
-
-void DrawUI();
-
-void ResetObjects();
-
-Game();
-
-void Run();
+}
